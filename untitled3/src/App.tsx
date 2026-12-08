@@ -31,7 +31,7 @@ const demoTasks = [
 
 function Layout() {
     // Стиль для NavLink — функция от isActive
-    const linkStyle = ({ isActive }) => ({
+    const linkStyle = ({ isActive }: { isActive: boolean }) => ({
         fontWeight: isActive ? 'bold' : 'normal',
         color: isActive ? '#3b82f6' : '#374151',
         textDecoration: 'none',
